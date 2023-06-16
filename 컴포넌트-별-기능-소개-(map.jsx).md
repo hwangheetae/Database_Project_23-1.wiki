@@ -8,33 +8,9 @@
     1.DB에서 헬스장의 경도와 위도를 호출한 후, 현재 위치 기준 1km 이내의 헬스장의 위치를 지도위에 마커로 표시
     2.Modal component 호출
 
-#### :computer: code
+### :computer: code
 <details>
-<summary>접기/펼치기</summary>
-import React, { useEffect, useState } from 'react';
-import { firestore } from "../../firebase";
-import { Map, MapMarker } from 'react-kakao-maps-sdk';
-import Button from '../ui/Button';
-import Modal from './modal';
-
-const getDistanceFromLatLonInKm = (lat1, lng1, lat2, lng2) => {
-  const deg2rad = (deg) => {
-    return deg * (Math.PI / 180);
-  }
-
-  var R = 6371; // 지구의 반지름 (단위: km)
-  var dLat = deg2rad(lat2 - lat1); // 위도 차이
-  var dLon = deg2rad(lng2 - lng1); // 경도 차이
-  var a =
-    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-    Math.cos(deg2rad(lat1)) *
-      Math.cos(deg2rad(lat2)) *
-      Math.sin(dLon / 2) *
-      Math.sin(dLon / 2);
-  var c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-  var distance = R * c; // 거리 (단위: km)
-  return distance;
-}
+<summary>DBtest()</summary>
 const DBtest = () => {
   const [data, setData] = useState([]);
   const [show, setShow] = useState(false);
@@ -146,6 +122,5 @@ const DBtest = () => {
   );
 };
 
-export default DBtest;
 
 </details>
