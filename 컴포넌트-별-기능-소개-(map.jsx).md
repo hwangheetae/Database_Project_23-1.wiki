@@ -11,13 +11,5 @@
 ### :computer: code
 <details>
 <summary>지도표시</summary>
-```React
-  const [Mystate, setMyState] = useState({
-    center: {
-      lat: 33.450701,
-      lng: 126.570667,
-    },
-    errMsg: null,
-    isLoading: true,
-  });
+
 </details>
