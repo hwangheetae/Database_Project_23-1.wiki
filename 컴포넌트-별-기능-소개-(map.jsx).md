@@ -12,8 +12,16 @@
 <details>
 <summary>지도표시</summary>
 
-![지도표시](https://github.com/hwangheetae/Database_Project_23-1/assets/62371559/9e66553a-9d7c-4071-982e-28c89fadf1d2)
-![지도표시2](https://github.com/hwangheetae/Database_Project_23-1/assets/62371559/948b6a13-535b-440d-93a2-46d5658574f5)
+```
+  const [Mystate, setMyState] = useState({
+    center: {
+      lat: 33.450701,
+      lng: 126.570667,
+    },
+    errMsg: null,
+    isLoading: true,
+  });
+```
 </details>
 
 <details>
