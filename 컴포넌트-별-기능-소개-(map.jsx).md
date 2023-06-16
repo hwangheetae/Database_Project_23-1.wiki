@@ -11,7 +11,7 @@
 ### :computer: code
 <details>
 <summary>지도표시</summary>
-const DBtest = () => {
+`const DBtest = () => {
   const [data, setData] = useState([]);
   const [show, setShow] = useState(false);
 
@@ -22,5 +22,5 @@ const DBtest = () => {
     },
     errMsg: null,
     isLoading: true,
-  });
+  });`
 </details>
