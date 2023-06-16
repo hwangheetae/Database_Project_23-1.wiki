@@ -12,7 +12,7 @@
 <details>
 <summary>지도표시</summary>
 
-```
+```javascript
   const [Mystate, setMyState] = useState({
     center: {
       lat: 33.450701,
@@ -27,7 +27,7 @@
 <details>
 <summary>GeoLocation</summary>
 
-```
+```javascript
   useEffect(() => {
     //find my position with GeoLocation
     if (navigator.geolocation) {
