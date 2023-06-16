@@ -11,10 +11,7 @@
 ### :computer: code
 <details>
 <summary>지도표시</summary>
-`const DBtest = () => {
-  const [data, setData] = useState([]);
-  const [show, setShow] = useState(false);
-
+```javascript
   const [Mystate, setMyState] = useState({
     center: {
       lat: 33.450701,
@@ -22,5 +19,5 @@
     },
     errMsg: null,
     isLoading: true,
-  });`
+  });
 </details>
