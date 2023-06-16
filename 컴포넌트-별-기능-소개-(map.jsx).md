@@ -1,4 +1,4 @@
-#map.jsx
+# map.jsx
 
 ### :world_map: 지도
 - 카카오맵 API를 이용하여 화면에 지도를 표시
