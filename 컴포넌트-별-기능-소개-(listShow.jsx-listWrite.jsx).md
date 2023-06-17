@@ -78,3 +78,22 @@ const ListWrite = () => {
   };
 ```
 </details>
+
+### :camera: image 
+<details>
+<summary>read</summary>
+
+![read](https://github.com/hwangheetae/Database_Project_23-1/assets/62371559/8261f0dc-a1d6-4943-a363-7809dd6378fd)
+</details>
+
+<details>
+<summary>write</summary>
+
+![write](https://github.com/hwangheetae/Database_Project_23-1/assets/62371559/f619d63d-e468-4963-9f9b-d1db85aaa294)
+</details>
+
+<details>
+<summary>delete</summary>
+
+![delete](https://github.com/hwangheetae/Database_Project_23-1/assets/62371559/def88dd4-0c32-4def-bee0-ac20bee5d28b)
+</details>
