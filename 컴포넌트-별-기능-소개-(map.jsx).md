@@ -113,10 +113,10 @@ const getDistanceFromLatLonInKm = (lat1, lng1, lat2, lng2) => {
 ```
 </details>
 
-<detail>
+<details>
 <summary>예시</summary>
 
 ![지도](https://github.com/hwangheetae/Database_Project_23-1/assets/62371559/40f239c4-d27d-4060-9a8c-5db6c5962c71)
 ![지도2](https://github.com/hwangheetae/Database_Project_23-1/assets/62371559/5b090431-b343-4bf4-b550-26cfcd78895f)
 
-</detail>
+</details>
